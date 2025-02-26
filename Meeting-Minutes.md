@@ -22,3 +22,24 @@ Ami - Developer
     - If pledge contacts with "I wanna pledge", put into database of resource donation
     - Recipient match request, "would you agree to send aid to them?"
     - With resources, quantity is important (Have 50, send 1, don't restrict access to other 49)
+
+# 02/22/25
+## Attendance: Ami, Jacob, and Rodrigo
+- Mysql needs tables of login information
+- Labeled Screens and empty boxes needed for the Demo
+- Login - Ami
+- Homepage - Ami
+- Creating info needed for website - Ami
+- Donation request catalog -
+- Adding a pledge - 
+- creating event - 
+- creating donation request -
+- Updating donation request -
+- Donation catalog (admin can match recipients to requests) - 
+- active donation status update (donor wants to donate, say that, indicate where sent, recipient will be notified of - donation and need to confirm having received it) -
+- Update pledge - 
+- Mysql - Jacob
+- Sign up - 
+- Fill this out as needed
+
+
